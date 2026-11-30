@@ -23,7 +23,7 @@ test.describe('Belanja & checkout', () => {
     await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
   });
 
-  test('checkout gagal jika First Name kosong', async ({
+  test('gagal jika First Name kosong', async ({
     loggedIn, inventoryPage, cartPage, checkoutPage,
   }) => {
     await inventoryPage.addToCart('Sauce Labs Onesie');
